@@ -8,7 +8,7 @@
 - **근본 원인**: 위치 업로드는 로그인 쿠키가 아니라 **Keychain의 기기 키(`hsdk_…`)** 로 인증한다(`DeviceKeyStore`). 키는 소스에 없고, timeline 웹의 "위치 기록 기기" 화면에서 등록할 때 앱으로 전달된다.
 - **수정**: 앱 안에서 timeline 웹 `/device` → "이 기기를 위치 기록 기기로 등록". 폐기도 같은 화면에서 한다. 401이어도 앱은 키를 지우지 않는다(서버 배포 실수로 키를 잃지 않게).
 - **감지**: `Logger` 출력의 `Device key …` / `Response status code: 401`.
-- **이력**: 예전에는 `TimelineAPI.swift`에 admin JWT가 하드코딩돼 있었다(공개 repo 노출). 소스에서는 제거했고, git 히스토리에 남은 토큰은 서버의 토큰 서명 키를 교체해 무효화한다. `git grep -n "eyJ" apps/` 가 비어 있어야 한다.
+- **주의**: 공개 repo이므로 토큰·키를 소스에 넣지 않는다. `git grep -n "eyJ" apps/` 가 비어 있어야 한다.
 
 ## 다른 머신/CI에서 `-scheme apps`가 안 보인다
 
