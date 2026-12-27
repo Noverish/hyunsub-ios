@@ -24,6 +24,7 @@
 |---|---|---|
 | `NSLocationAlwaysAndWhenInUseUsageDescription` | (한국어 문구) | 백그라운드 위치 추적 |
 | `NSLocationWhenInUseUsageDescription` | (한국어 문구) | 위치 기반 서비스 |
+| `NSPhotoLibraryAddUsageDescription` | (한국어 문구) | 웹의 공유 창(`navigator.share`)에 "이미지 저장"이 나오게 한다(video 스크린샷). 없으면 그 항목이 조용히 빠진다 |
 | `UIBackgroundModes` | `[location]` | 백그라운드 위치 |
 | `NSAppTransportSecurity.NSAllowsArbitraryLoads` | `true` | ATS 비활성(임의 HTTP) |
 

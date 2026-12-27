@@ -23,7 +23,7 @@ apps/
 ├── LocationManager.swift # CLLocationManager 싱글톤(significant changes, 백그라운드)
 ├── TimelineAPI.swift    # URLSession 싱글톤, timeline API로 위치 PUT
 ├── Logger.swift         # 타임스탬프 print 로거
-├── Info.plist           # 위치 권한 문구, 백그라운드 모드, ATS
+├── Info.plist           # 위치·사진 저장 권한 문구, 백그라운드 모드, ATS
 └── Assets.xcassets
 appsTests/  appsUITests/ # XCTest (현재 템플릿 스텁)
 ```
